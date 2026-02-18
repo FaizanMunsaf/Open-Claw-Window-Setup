@@ -1,0 +1,29 @@
+# OpenClaw sensitive files (tokens, API keys)
+# These are stored in user's home directory anyway, but just in case
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# Any copied config files with tokens
+openclaw.json
+auth-profiles.json
+auth.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
